@@ -1,8 +1,10 @@
+
+***
 #### 普通情况
 config文件中写入`@regex test ([a-zA-Z]*[1-9][0-9]*)[.]in \1[.]out`后，上传到题目中即可。（正则表达）
 #### 复杂情况
 将配置文件按如下例子编写后（注意缩进是严格的），命名成`conf.cson`文件后，上传到题目中即可。  
-补充说明:若同时存在`config`文件和`conf.cson`文件,`config`文件配置优先.
+**若同时存在`config`文件和`conf.cson`文件,`config`文件配置优先.**
 ```yml
 # XJOI目前的config是这样的：
 # 当然，该文件可以用同语意的 json、toml、yaml 来替代
